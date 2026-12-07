@@ -127,6 +127,18 @@
             color: var(--primary);
         }
 
+        .btn-online-guide {
+            background: #ef4444;
+            border-color: #dc2626;
+            color: #ffffff;
+        }
+
+        .btn-online-guide:hover {
+            background: #dc2626;
+            border-color: #b91c1c;
+            color: #ffffff;
+        }
+
         /* Stats Bar */
         .stats-bar {
             display: flex;
@@ -536,6 +548,7 @@
             <p>صيدليات خليل - تحديث مباشر عبر Google Sheets</p>
         </div>
         <div class="controls">
+            <a class="btn btn-online-guide" href="https://mzalkhalilpharma-sudo.github.io/pharmacy-systems-guide/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-laptop-medical"></i> خطوات السيستم الأونلاين</a>
             <button class="btn btn-sheet" onclick="openSheetModal()"><i class="fa-solid fa-table"></i> رابط الشيت</button>
             <button class="btn" onclick="fetchData()"><i class="fa-solid fa-sync"></i> تحديث البيانات</button>
             <button class="btn" onclick="toggleTheme()"><i class="fa-solid fa-moon" id="theme-icon"></i></button>
